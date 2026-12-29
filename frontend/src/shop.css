@@ -1,0 +1,159 @@
+.back-store { color: white; text-decoration: none; font-size: 16px }
+.lab-note { background: #fff7ee; line-height: 1.5; padding: 10px 20px; font-size: 13px }
+.agent-header { border-top: 1px solid var(--line); padding-top: 12px }
+.agent-header textarea { display: block; width: 100%; padding: 10px; font: 13px/1.5 var(--mono); border: 1px solid #d5dce7; border-radius: 7px; resize: vertical }
+.menu { max-height: 62vh; overflow-y: auto }
+.shop {
+  --forest: #175735;
+  --ink: #17241d;
+  --quiet: #637168;
+  --border: #dce1db;
+  background: #f6f7f4;
+  color: var(--ink);
+  min-height: 100dvh;
+}
+.shop a { color: inherit; text-decoration: none }
+.shop button:hover, .shop a:hover { color: #27854c }
+.shop :focus-visible { outline: 2px solid #639578; outline-offset: 3px }
+.wrap { margin: auto; width: min(90%, 1240px) }
+.shop-top { background: white; position: relative; z-index: 1 }
+.shop-top .wrap, .links, .catalog-top, .find, .filter-by, .sort-by, .card-top, .card-bottom,
+.specs, .specs span, .shop footer, .modal-top, .total { display: flex; align-items: center }
+.shop-top .wrap { height: 76px; gap: 30px }
+.shop .shop-logo { font-size: 25px; letter-spacing: -1.3px; color: var(--forest); font-weight: 800; gap: 10px }
+.shop-logo img { width: 39px }
+.links { gap: clamp(20px, 3vw, 46px); margin-left: 4vw }
+.saved { margin-left: auto }
+.saved svg, .card-top svg { width: 22px; height: 22px }
+.saved b { background: var(--forest); color: white; padding: 3px 6px; border-radius: 30px; font-size: 11px }
+.shop .api-link { color: var(--forest); border: 1px solid #cbd9ce; border-radius: 9px; padding: 9px 14px; font-size: 13px; font-weight: 650 }
+.shop .api-link:hover { background: #f2f7f2 }
+.mobile-menu { display: none }
+.hero {
+  background: linear-gradient(90deg, #0d160f52, transparent 62%), url(./hero.webp) center center / cover;
+  color: white;
+  display: flex;
+  min-height: clamp(330px, 30vw, 560px);
+}
+.hero .wrap { padding-block: 36px }
+.kicker { font-size: 12px; font-weight: 650; letter-spacing: 2.2px; display: flex; align-items: center; gap: 12px; text-transform: uppercase }
+.kicker::before { content: ''; width: 36px; height: 3px; background: #ffd13b }
+.hero h1 { margin: 18px 0 32px; font-size: clamp(39px, 4.5vw, 70px); letter-spacing: -.05em; line-height: 1.06; font-weight: 740 }
+.hero button { background: #ffce39; color: #192318; height: 51px; padding-inline: 23px; border-radius: 10px; font-weight: 650; gap: 22px; font-size: 15px }
+.hero button:hover { color: black; background: #ffdc65 }
+.hero svg { width: 20px; height: 20px; stroke-width: 2.3 }
+.catalog { padding-top: 40px }
+.catalog-top h2 { font-size: clamp(26px, 2.45vw, 38px); letter-spacing: -.045em; font-weight: 735; gap: 14px }
+.catalog-top h2 span { color: #627366; background: #e6ebe4; font-size: 16px; padding: 5px 10px; border-radius: 20px; letter-spacing: 0 }
+.sort-by { position: relative; font-size: 14px; font-weight: 550; gap: 9px }
+.sort-by select { padding: 7px 23px 7px 0; field-sizing: content }
+.sort-by svg:first-child { color: var(--quiet) }
+.shop select { appearance: none; border: 0; background: none }
+.filters { display: grid; grid-template-columns: 1.7fr 1fr 1fr auto; gap: 14px; margin: 24px 0 }
+.find, .filter-by { border: 1px solid var(--border); background: white; border-radius: 10px; height: 48px; min-width: 0; position: relative }
+.find { gap: 11px; padding: 0 17px; color: var(--quiet) }
+.find input { width: 100%; color: var(--ink); border: 0; outline: 0 }
+.find:focus-within { border-color: var(--forest) }
+.find input::placeholder { color: #7d867f }
+.filter-by select { padding: 0 36px 0 16px; width: 100%; height: 100% }
+.sort-by svg:last-child, .filter-by svg { pointer-events: none; position: absolute; right: 0; width: 16px }
+.filter-by svg { right: 14px }
+.filters button { padding: 0 15px; color: var(--quiet) }
+.filters button svg { width: 16px }
+.cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px }
+.cards article, .notice { padding: 20px 23px 22px; border: 1px solid #e3e7e1; border-radius: 16px; background: white }
+.cards article { transition: box-shadow .2s }
+.cards article:hover { box-shadow: 0 6px 26px #1836190d }
+.card-top, .card-bottom, .shop footer, .total { justify-content: space-between }
+.card-top { position: relative; z-index: 1; pointer-events: none }
+.card-top span { display: flex; align-items: center; gap: 7px; color: #237344; font-weight: 550; font-size: 12px; background: #ebf7ed; padding: 6px 10px; border-radius: 15px }
+.card-top span::before { content: ''; background: #309952; width: 6px; height: 6px; border-radius: 50% }
+.card-top button { pointer-events: auto; color: #77827a; padding: 4px }
+.card-top button[aria-pressed=true] svg { color: #cf453c; fill: currentColor }
+.product { width: 100%; flex-direction: column; align-items: stretch; text-align: left; gap: 18px }
+.tractor-photo {
+  width: 78%; max-width: 286px; aspect-ratio: 627/438; margin: 0 auto;
+  background: url(./products.webp) left top / 200% auto no-repeat;
+}
+.photo-3, .photo-4 { aspect-ratio: 627/412; background-position-y: 52.4%; margin-block: 2% }
+.photo-5, .photo-6 { aspect-ratio: 627/400; background-position-y: bottom; margin-block: 2.35% }
+.photo-2, .photo-4, .photo-6 { background-position-x: right }
+.product strong, .card-bottom strong, .total strong { font-size: clamp(19px, 1.65vw, 25px); letter-spacing: -.045em; font-weight: 700 }
+.specs { font-size: 13px; color: var(--quiet); margin: 13px 0 20px; gap: 16px; flex-wrap: wrap }
+.specs span { gap: 6px }
+.specs svg { width: 16px; height: 16px }
+.card-bottom { border-top: 1px solid #e8ebe6; padding-top: 18px; gap: 8px; flex-wrap: wrap }
+.go { background: var(--forest); border-radius: 9px; height: 42px; color: white; padding: 0 16px; gap: 13px }
+.shop .go:hover { color: white; background: #237349 }
+.shop footer { margin-top: 46px; padding-block: 30px; border-top: 1px solid var(--border); font-size: 13px; color: var(--quiet); gap: 18px; flex-wrap: wrap }
+.notice { padding-block: 60px; text-align: center; font-size: 16px }
+.notice button, .shop .receipt a { margin: 20px auto 0; color: var(--forest) }
+body:has(dialog[open]) { overflow: hidden }
+.shop-dialog { width: min(94%, 465px); max-height: 93dvh }
+.shop-dialog > div { padding: 25px }
+.modal-top { margin-bottom: 18px }
+.modal-top h2 { font-size: 23px; letter-spacing: -.9px }
+.modal-top button { padding: 6px }
+.modal-top svg { width: 23px; height: 23px }
+.shop-dialog .tractor-photo { max-width: 206px; margin: auto }
+.shop-dialog .specs { justify-content: center; margin-bottom: 12px }
+.shop-dialog p, .shop-dialog small { line-height: 1.5; color: var(--quiet) }
+.shop-dialog form { display: grid; gap: 14px; margin-top: 18px }
+.shop-dialog label { display: grid; gap: 6px; font-size: 13px; font-weight: 550 }
+.shop-dialog input { padding: 11px 12px; border: 1px solid var(--border); border-radius: 8px; font-size: 15px }
+.shop-dialog input[type=number] { width: 98px }
+.total { align-items: end }
+.total strong { margin-bottom: 7px }
+.shop-dialog .go { height: 47px; width: 100% }
+.shop-dialog [role=alert] { color: #bb3929 }
+.receipt { text-align: center; padding-top: 12px }
+.receipt > svg { width: 50px; height: 50px; background: #e8f7e8; color: var(--forest); border-radius: 50%; padding: 10px; margin-bottom: 17px }
+.receipt h3 { font-size: 22px }
+.receipt p { margin-bottom: 18px }
+@media (max-width: 1050px) {
+  .wrap { width: 93% }
+  .links { margin-left: 1vw }
+  .cards { gap: 14px }
+  .cards article { padding: 16px }
+  .specs { gap: 9px; font-size: 12px }
+  .go { padding-inline: 12px; gap: 6px }
+}
+@media (max-width: 900px) {
+  .shop-top .wrap { gap: 18px; height: 66px }
+  .links { display: none }
+  .links.opened { display: grid; position: absolute; inset: 100% 0 auto; margin: 0; background: white; padding: 20px }
+  .mobile-menu { display: flex }
+  .cards { grid-template-columns: repeat(2, minmax(0, 1fr)) }
+  .hero { background-position: 61% center; min-height: 290px }
+  .filters { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px }
+  .find { grid-column: 1/-1 }
+}
+@media (max-width: 650px) {
+  .shop-top .wrap { gap: 14px }
+  .shop .shop-logo { font-size: 20px; gap: 7px }
+  .shop-logo img { width: 32px }
+  .shop .api-link { padding: 7px; gap: 4px; font-size: 12px }
+  .saved span { display: none }
+  .saved { gap: 3px }
+  .hero { min-height: 320px; background-position: 69% center; background-image: linear-gradient(90deg,#090f0bd9, #10150e52 65%, transparent), url(./hero.webp) }
+  .hero h1 { font-size: clamp(29px, 7.6vw, 40px); margin-block: 15px 25px }
+  .hero button { height: 43px; padding-inline: 15px; font-size: 13px; gap: 13px }
+  .kicker { font-size: 10px }
+  .catalog { padding-top: 26px }
+  .catalog-top { flex-wrap: wrap; gap: 11px }
+  .catalog-top h2 { gap: 8px }
+  .sort-by { font-size: 13px }
+  .filters { grid-template-columns: 1fr 1fr; margin: 10px 0 16px; font-size: 13px }
+  .filters button { grid-column: 1/-1; justify-self: end; padding: 3px 0 }
+  .filter-by select { padding: 0 23px 0 10px }
+  .filter-by svg { right: 7px }
+  .cards { grid-template-columns: minmax(0, 1fr) }
+  .cards article { padding: 20px }
+  .specs { gap: 14px }
+  .shop-dialog > div { padding: 19px }
+}
+@media (max-width: 380px) {
+  .shop-top .wrap { gap: 9px }
+  .shop .api-link svg { display: none }
+  .specs { gap: 7px }
+}

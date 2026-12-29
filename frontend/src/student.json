@@ -1,0 +1,9 @@
+{
+  "name": "Анна",
+  "age": 24,
+  "isStudent": true,
+  "skills": [
+    "Python",
+    "React"
+  ]
+}
